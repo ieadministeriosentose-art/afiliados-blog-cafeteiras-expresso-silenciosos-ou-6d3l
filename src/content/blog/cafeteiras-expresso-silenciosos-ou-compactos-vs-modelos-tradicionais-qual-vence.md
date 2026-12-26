@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos vs modelos tradicionais: qual vence?"
 description: "Cafeteiras Expresso Silenciosos ou Compactos vs modelos tradicionais: qual vence?"
 pubDate: "2026-12-26"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-vs-modelos-tradicionais-qual-vence.jpg"
+heroImage: "https://images.pexels.com/photos/34369008/pexels-photo-34369008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expressa silenciosa"
   - "café expresso tradicional"

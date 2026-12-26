@@ -2,7 +2,7 @@
 title: "Análise profunda: Cafeteiras Expresso Silenciosos ou Compactos valem o investimento em 2024?"
 description: "Análise profunda: Cafeteiras Expresso Silenciosos ou Compactos valem o investimento em 2024?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-profunda-cafeteiras-expresso-silenciosos-ou-compactos-valem-o-investimen.jpg"
+heroImage: "https://images.pexels.com/photos/38274450/pexels-photo-38274450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "DeLonghi ECAM23460B Espresso Maker Compacto Silencioso"

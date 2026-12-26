@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos salvam cozinhas pequenas?"
 description: "Cafeteiras Expresso Silenciosos ou Compactos salvam cozinhas pequenas?"
 pubDate: "2026-12-26"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-salvam-cozinhas-pequenas.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira silenciosa"
   - "café espresso"

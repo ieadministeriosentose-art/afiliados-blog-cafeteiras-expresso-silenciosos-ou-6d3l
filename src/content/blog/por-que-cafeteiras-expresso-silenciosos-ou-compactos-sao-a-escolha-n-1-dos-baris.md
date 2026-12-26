@@ -2,7 +2,7 @@
 title: "Por que Cafeteiras Expresso Silenciosos ou Compactos são a escolha nº 1 dos baristas caseiros"
 description: "Por que Cafeteiras Expresso Silenciosos ou Compactos são a escolha nº 1 dos baristas caseiros"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-cafeteiras-expresso-silenciosos-ou-compactos-sao-a-escolha-n-1-dos-baris.jpg"
+heroImage: "https://images.pexels.com/photos/15228655/pexels-photo-15228655.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
 ---

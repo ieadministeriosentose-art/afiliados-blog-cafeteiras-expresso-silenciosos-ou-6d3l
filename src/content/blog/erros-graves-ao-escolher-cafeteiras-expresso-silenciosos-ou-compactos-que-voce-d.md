@@ -2,7 +2,7 @@
 title: "Erros graves ao escolher Cafeteiras Expresso Silenciosos ou Compactos que você deve evitar"
 description: "Erros graves ao escolher Cafeteiras Expresso Silenciosos ou Compactos que você deve evitar"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-graves-ao-escolher-cafeteiras-expresso-silenciosos-ou-compactos-que-voce-d.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"

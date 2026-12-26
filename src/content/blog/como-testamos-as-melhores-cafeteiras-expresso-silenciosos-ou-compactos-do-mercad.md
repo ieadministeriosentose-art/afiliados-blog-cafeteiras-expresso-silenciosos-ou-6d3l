@@ -2,7 +2,7 @@
 title: "Como testamos as melhores Cafeteiras Expresso Silenciosos ou Compactos do mercado"
 description: "Como testamos as melhores Cafeteiras Expresso Silenciosos ou Compactos do mercado"
 pubDate: "2026-12-26"
-heroImage: "/images/como-testamos-as-melhores-cafeteiras-expresso-silenciosos-ou-compactos-do-mercad.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "cafeteiras compactas"
