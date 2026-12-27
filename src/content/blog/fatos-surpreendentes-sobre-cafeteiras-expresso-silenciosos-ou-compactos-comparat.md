@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos que mudarão sua compra."
 description: "Fatos surpreendentes sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos que mudarão sua compra."
 pubDate: "2026-12-27"
-heroImage: "/images/fatos-surpreendentes-sobre-cafeteiras-expresso-silenciosos-ou-compactos-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteira Compacta"

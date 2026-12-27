@@ -2,7 +2,7 @@
 title: "Avaliação sem censura: os melhores Cafeteiras Expresso Silenciosos ou Compactos comparativos do mercado."
 description: "Avaliação sem censura: os melhores Cafeteiras Expresso Silenciosos ou Compactos comparativos do mercado."
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-sem-censura-os-melhores-cafeteiras-expresso-silenciosos-ou-compactos-c.jpg"
+heroImage: "https://images.pexels.com/photos/34452501/pexels-photo-34452501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteira Compacta"

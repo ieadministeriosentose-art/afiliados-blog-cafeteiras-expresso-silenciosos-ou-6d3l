@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos comparativos: qual cabe na sua rotina matinal?"
 description: "Cafeteiras Expresso Silenciosos ou Compactos comparativos: qual cabe na sua rotina matinal?"
 pubDate: "2026-12-27"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-comparativos-qual-cabe-na-sua-rotin.jpg"
+heroImage: "https://images.pexels.com/photos/17660748/pexels-photo-17660748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras"
   - "expresso"

@@ -2,7 +2,7 @@
 title: "Análise definitiva: Cafeteiras Expresso Silenciosos ou Compactos comparativos valem o investimento em 2024?"
 description: "Descubra as cafeteiras expresso silenciosas e compactas ideais para o seu lar em 2024. Escolha a melhor opção entre várias marcas premium com nossa análise definitiva."
 pubDate: "2026-12-27"
-heroImage: "/images/analise-definitiva-cafeteiras-expresso-silenciosos-ou-compactos-comparativos-val.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "definitiva"

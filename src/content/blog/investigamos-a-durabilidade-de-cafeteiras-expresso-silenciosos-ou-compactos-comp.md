@@ -2,7 +2,7 @@
 title: "Investigamos a durabilidade de Cafeteiras Expresso Silenciosos ou Compactos comparativos no longo prazo."
 description: "Investigamos a durabilidade de Cafeteiras Expresso Silenciosos ou Compactos comparativos no longo prazo."
 pubDate: "2026-12-27"
-heroImage: "/images/investigamos-a-durabilidade-de-cafeteiras-expresso-silenciosos-ou-compactos-comp.jpg"
+heroImage: "https://images.pexels.com/photos/30899953/pexels-photo-30899953.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "cafeteira compacta"

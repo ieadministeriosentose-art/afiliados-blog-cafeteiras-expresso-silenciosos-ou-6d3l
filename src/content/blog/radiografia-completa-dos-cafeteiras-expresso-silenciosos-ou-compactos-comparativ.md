@@ -2,7 +2,7 @@
 title: "Radiografia completa dos Cafeteiras Expresso Silenciosos ou Compactos comparativos mais vendidos."
 description: "Radiografia completa dos Cafeteiras Expresso Silenciosos ou Compactos comparativos mais vendidos."
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-completa-dos-cafeteiras-expresso-silenciosos-ou-compactos-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/38274450/pexels-photo-38274450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café espresso"

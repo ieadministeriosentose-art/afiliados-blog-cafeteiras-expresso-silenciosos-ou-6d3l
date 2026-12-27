@@ -2,7 +2,7 @@
 title: "Transforme sua cozinha usando Cafeteiras Expresso Silenciosos ou Compactos comparativos de alta performance."
 description: "Transforme sua cozinha usando Cafeteiras Expresso Silenciosos ou Compactos comparativos de alta performance."
 pubDate: "2026-12-27"
-heroImage: "/images/transforme-sua-cozinha-usando-cafeteiras-expresso-silenciosos-ou-compactos-compa.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "cafeteiras silenciosas"

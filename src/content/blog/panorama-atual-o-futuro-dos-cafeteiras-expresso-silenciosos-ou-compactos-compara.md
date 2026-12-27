@@ -2,7 +2,7 @@
 title: "Panorama atual: o futuro dos Cafeteiras Expresso Silenciosos ou Compactos comparativos na sua casa."
 description: "Panorama atual: o futuro dos Cafeteiras Expresso Silenciosos ou Compactos comparativos na sua casa."
 pubDate: "2026-12-27"
-heroImage: "/images/panorama-atual-o-futuro-dos-cafeteiras-expresso-silenciosos-ou-compactos-compara.jpg"
+heroImage: "https://images.pexels.com/photos/17660749/pexels-photo-17660749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteira Espresso Compacta"

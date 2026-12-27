@@ -2,7 +2,7 @@
 title: "Erros comuns ao escolher Cafeteiras Expresso Silenciosos ou Compactos comparativos que você deve evitar."
 description: "Erros comuns ao escolher Cafeteiras Expresso Silenciosos ou Compactos comparativos que você deve evitar."
 pubDate: "2026-12-27"
-heroImage: "/images/erros-comuns-ao-escolher-cafeteiras-expresso-silenciosos-ou-compactos-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/32339279/pexels-photo-32339279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina expresso compacta"

@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos revelados."
 description: "Mitos e verdades sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos revelados."
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cafeteiras-expresso-silenciosos-ou-compactos-comparativos.jpg"
+heroImage: "https://images.pexels.com/photos/17462147/pexels-photo-17462147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteira Expresso Compacta"

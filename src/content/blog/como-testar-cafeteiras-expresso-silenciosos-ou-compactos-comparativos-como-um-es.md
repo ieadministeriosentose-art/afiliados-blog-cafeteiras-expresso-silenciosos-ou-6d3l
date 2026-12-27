@@ -2,7 +2,7 @@
 title: "Como testar Cafeteiras Expresso Silenciosos ou Compactos comparativos como um especialista em café."
 description: "Como testar Cafeteiras Expresso Silenciosos ou Compactos comparativos como um especialista em café."
 pubDate: "2026-12-27"
-heroImage: "/images/como-testar-cafeteiras-expresso-silenciosos-ou-compactos-comparativos-como-um-es.jpg"
+heroImage: "https://images.pexels.com/photos/13789908/pexels-photo-13789908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteira Compacta"

@@ -2,7 +2,7 @@
 title: "Comparativo oculto: o que os fabricantes não contam sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos."
 description: "Comparativo oculto: o que os fabricantes não contam sobre Cafeteiras Expresso Silenciosos ou Compactos comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-oculto-o-que-os-fabricantes-nao-contam-sobre-cafeteiras-expresso-sil.jpg"
+heroImage: "https://images.pexels.com/photos/15763951/pexels-photo-15763951.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Cafeteira Expresso Compacta"

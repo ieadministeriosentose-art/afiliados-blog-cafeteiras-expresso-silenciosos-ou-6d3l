@@ -2,7 +2,7 @@
 title: "Desmistificando o funcionamento de Cafeteiras Expresso Silenciosos ou Compactos comparativos modernos."
 description: "Desmistificando o funcionamento de Cafeteiras Expresso Silenciosos ou Compactos comparativos modernos."
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-o-funcionamento-de-cafeteiras-expresso-silenciosos-ou-compactos-.jpg"
+heroImage: "https://images.pexels.com/photos/33775753/pexels-photo-33775753.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina de café compacta"

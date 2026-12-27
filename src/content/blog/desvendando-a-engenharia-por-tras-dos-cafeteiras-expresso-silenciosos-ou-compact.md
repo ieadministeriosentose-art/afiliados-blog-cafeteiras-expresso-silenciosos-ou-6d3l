@@ -2,7 +2,7 @@
 title: "Desvendando a engenharia por trás dos Cafeteiras Expresso Silenciosos ou Compactos comparativos."
 description: "Desvendando a engenharia por trás dos Cafeteiras Expresso Silenciosos ou Compactos comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-a-engenharia-por-tras-dos-cafeteiras-expresso-silenciosos-ou-compact.jpg"
+heroImage: "https://images.pexels.com/photos/14764710/pexels-photo-14764710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"

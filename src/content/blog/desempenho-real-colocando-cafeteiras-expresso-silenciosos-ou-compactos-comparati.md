@@ -2,7 +2,7 @@
 title: "Desempenho real: colocando Cafeteiras Expresso Silenciosos ou Compactos comparativos à prova."
 description: "Desempenho real: colocando Cafeteiras Expresso Silenciosos ou Compactos comparativos à prova."
 pubDate: "2026-12-27"
-heroImage: "/images/desempenho-real-colocando-cafeteiras-expresso-silenciosos-ou-compactos-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"
