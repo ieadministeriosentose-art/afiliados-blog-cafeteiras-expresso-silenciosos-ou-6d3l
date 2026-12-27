@@ -2,7 +2,7 @@
 title: "Análise Profunda: Cafeteiras Expresso Silenciosos ou Compactos guia de compra Vale a Pena?"
 description: "Análise Profunda: Cafeteiras Expresso Silenciosos ou Compactos guia de compra Vale a Pena?"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-profunda-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-compra-val.jpg"
+heroImage: "https://images.pexels.com/photos/34452501/pexels-photo-34452501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café expresso em casa"

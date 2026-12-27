@@ -2,7 +2,7 @@
 title: "Comparativo Definitivo: Cafeteiras Expresso Silenciosos ou Compactos guia de compra vs Convencionais"
 description: "Descubra as principais diferenças entre cafeteiras expresso silenciosas e compactas versus convencionais. Confira nosso guia completo para escolher a melhor opção."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-definitivo-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/32339279/pexels-photo-32339279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "café expresso em casa"

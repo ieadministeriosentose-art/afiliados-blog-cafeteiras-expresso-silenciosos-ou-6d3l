@@ -2,7 +2,7 @@
 title: "Vantagens Ocultas de Ter Cafeteiras Expresso Silenciosos ou Compactos guia de compra em Casa"
 description: "Vantagens Ocultas de Ter Cafeteiras Expresso Silenciosos ou Compactos guia de compra em Casa"
 pubDate: "2026-12-27"
-heroImage: "/images/vantagens-ocultas-de-ter-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/5825364/pexels-photo-5825364.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina de café compacta"

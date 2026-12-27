@@ -2,7 +2,7 @@
 title: "Descubra as Melhores Cafeteiras Expresso Silenciosos ou Compactos guia de compra do Mercado"
 description: "Descubra as Melhores Cafeteiras Expresso Silenciosos ou Compactos guia de compra do Mercado"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-as-melhores-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina de café compacta"

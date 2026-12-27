@@ -2,7 +2,7 @@
 title: "Desvendando os Mistérios de Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 description: "Desvendando os Mistérios de Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-os-misterios-de-cafeteiras-expresso-silenciosos-ou-compactos-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/32339279/pexels-photo-32339279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
 ---

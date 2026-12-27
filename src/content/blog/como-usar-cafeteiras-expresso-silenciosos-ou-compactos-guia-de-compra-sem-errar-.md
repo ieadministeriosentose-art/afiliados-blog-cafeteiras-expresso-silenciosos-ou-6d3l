@@ -2,7 +2,7 @@
 title: "Como Usar Cafeteiras Expresso Silenciosos ou Compactos guia de compra sem Errar na Escolha"
 description: "Como Usar Cafeteiras Expresso Silenciosos ou Compactos guia de compra sem Errar na Escolha"
 pubDate: "2026-12-27"
-heroImage: "/images/como-usar-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-compra-sem-errar-.jpg"
+heroImage: "https://images.pexels.com/photos/15763951/pexels-photo-15763951.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "modelos compactos"

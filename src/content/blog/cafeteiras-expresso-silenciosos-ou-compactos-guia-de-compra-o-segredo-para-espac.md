@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos guia de compra: O Segredo para Espaços Pequenos"
 description: "Cafeteiras Expresso Silenciosos ou Compactos guia de compra: O Segredo para Espaços Pequenos"
 pubDate: "2026-12-27"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-guia-de-compra-o-segredo-para-espac.jpg"
+heroImage: "https://images.pexels.com/photos/5825364/pexels-photo-5825364.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira"
   - "espresso"

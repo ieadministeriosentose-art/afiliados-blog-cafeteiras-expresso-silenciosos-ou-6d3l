@@ -2,7 +2,7 @@
 title: "Checklist Definitivo para Avaliar Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 description: "Checklist Definitivo para Avaliar Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-definitivo-para-avaliar-cafeteiras-expresso-silenciosos-ou-compactos-g.jpg"
+heroImage: "https://images.pexels.com/photos/6533958/pexels-photo-6533958.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "compras inteligentes"

@@ -2,7 +2,7 @@
 title: "Investimento Inteligente: Cafeteiras Expresso Silenciosos ou Compactos guia de compra Analisadas"
 description: "Investimento Inteligente: Cafeteiras Expresso Silenciosos ou Compactos guia de compra Analisadas"
 pubDate: "2026-12-27"
-heroImage: "/images/investimento-inteligente-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/38274450/pexels-photo-38274450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Cafeteira Compacta"

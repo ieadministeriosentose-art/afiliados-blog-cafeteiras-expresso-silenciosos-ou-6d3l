@@ -2,7 +2,7 @@
 title: "Qual o Impacto Real de Cafeteiras Expresso Silenciosos ou Compactos guia de compra na sua Rotina?"
 description: "Qual o Impacto Real de Cafeteiras Expresso Silenciosos ou Compactos guia de compra na sua Rotina?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-o-impacto-real-de-cafeteiras-expresso-silenciosos-ou-compactos-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/15918425/pexels-photo-15918425.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "cafeteiras compactas"

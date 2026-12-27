@@ -2,7 +2,7 @@
 title: "Guia de Sobrevivência para Comprar Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 description: "Guia de Sobrevivência para Comprar Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-para-comprar-cafeteiras-expresso-silenciosos-ou-compactos-.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "café de máquina"

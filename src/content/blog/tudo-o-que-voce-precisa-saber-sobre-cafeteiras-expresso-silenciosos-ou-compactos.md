@@ -2,7 +2,7 @@
 title: "Tudo o que Você Precisa Saber sobre Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 description: "Tudo o que Você Precisa Saber sobre Cafeteiras Expresso Silenciosos ou Compactos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-cafeteiras-expresso-silenciosos-ou-compactos.jpg"
+heroImage: "https://images.pexels.com/photos/17660748/pexels-photo-17660748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosa"
   - "Cafeteira Compacta"
