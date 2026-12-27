@@ -2,7 +2,7 @@
 title: "Comparativo secreto: Respondendo as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes do mercado"
 description: "Comparativo secreto: Respondendo as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes do mercado"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-secreto-respondendo-as-cafeteiras-expresso-silenciosos-ou-compactos-.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "silenciosas"

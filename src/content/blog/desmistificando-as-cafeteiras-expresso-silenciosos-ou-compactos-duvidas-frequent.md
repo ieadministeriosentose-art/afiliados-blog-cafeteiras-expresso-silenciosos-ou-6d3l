@@ -2,7 +2,7 @@
 title: "Desmistificando as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes mais buscadas"
 description: "Desmistificando as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes mais buscadas"
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-as-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/19109077/pexels-photo-19109077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "cafeteira compacta"

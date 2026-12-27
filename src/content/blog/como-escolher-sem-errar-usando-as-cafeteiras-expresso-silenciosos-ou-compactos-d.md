@@ -2,7 +2,7 @@
 title: "Como escolher sem errar usando as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Como escolher sem errar usando as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-sem-errar-usando-as-cafeteiras-expresso-silenciosos-ou-compactos-d.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "café expresso"
   - "cafeteiras expresso silenciosas"

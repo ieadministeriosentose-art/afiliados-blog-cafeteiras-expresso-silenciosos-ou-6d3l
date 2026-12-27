@@ -2,7 +2,7 @@
 title: "Qual o segredo por trás das Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes?"
 description: "Qual o segredo por trás das Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-o-segredo-por-tras-das-cafeteiras-expresso-silenciosos-ou-compactos-duvidas.jpg"
+heroImage: "https://images.pexels.com/photos/34452501/pexels-photo-34452501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "café em casa"

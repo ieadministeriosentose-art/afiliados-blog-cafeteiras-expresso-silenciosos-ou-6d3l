@@ -2,7 +2,7 @@
 title: "Tudo o que você ignorava sobre Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Tudo o que você ignorava sobre Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-ignorava-sobre-cafeteiras-expresso-silenciosos-ou-compactos-duvi.jpg"
+heroImage: "https://images.pexels.com/photos/12519362/pexels-photo-12519362.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "café expresso"

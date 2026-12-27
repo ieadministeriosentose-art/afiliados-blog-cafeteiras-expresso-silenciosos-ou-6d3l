@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes: O que ninguém te conta antes de comprar"
 description: "Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes: O que ninguém te conta antes de comprar"
 pubDate: "2026-12-27"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequentes-o-que-ninguem-te.jpg"
+heroImage: "https://images.pexels.com/photos/36946353/pexels-photo-36946353.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "silenciosas"

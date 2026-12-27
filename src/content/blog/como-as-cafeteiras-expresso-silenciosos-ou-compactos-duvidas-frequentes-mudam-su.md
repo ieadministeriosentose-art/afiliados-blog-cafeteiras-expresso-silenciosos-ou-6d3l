@@ -2,7 +2,7 @@
 title: "Como as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes mudam sua rotina matinal"
 description: "Como as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes mudam sua rotina matinal"
 pubDate: "2026-12-27"
-heroImage: "/images/como-as-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequentes-mudam-su.jpg"
+heroImage: "https://images.pexels.com/photos/6612589/pexels-photo-6612589.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "cafeteira compacta"

@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes respondidas em detalhes"
 description: "Guia de sobrevivência: Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes respondidas em detalhes"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/19109077/pexels-photo-19109077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "café matinal tranquilo"

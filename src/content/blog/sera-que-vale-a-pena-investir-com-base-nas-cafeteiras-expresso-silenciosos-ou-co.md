@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir com base nas Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes?"
 description: "Será que vale a pena investir com base nas Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes?"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-que-vale-a-pena-investir-com-base-nas-cafeteiras-expresso-silenciosos-ou-co.jpg"
+heroImage: "https://images.pexels.com/photos/33775753/pexels-photo-33775753.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Cafeteira Compacta"

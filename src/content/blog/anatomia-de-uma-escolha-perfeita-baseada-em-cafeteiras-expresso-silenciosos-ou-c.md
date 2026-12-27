@@ -2,7 +2,7 @@
 title: "Anatomia de uma escolha perfeita baseada em Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Anatomia de uma escolha perfeita baseada em Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/anatomia-de-uma-escolha-perfeita-baseada-em-cafeteiras-expresso-silenciosos-ou-c.jpg"
+heroImage: "https://images.pexels.com/photos/12304523/pexels-photo-12304523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira"
   - "expresso silencioso"

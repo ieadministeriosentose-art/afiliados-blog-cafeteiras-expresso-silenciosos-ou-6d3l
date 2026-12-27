@@ -2,7 +2,7 @@
 title: "Erros fatais ao pesquisar sobre Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Erros fatais ao pesquisar sobre Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-fatais-ao-pesquisar-sobre-cafeteiras-expresso-silenciosos-ou-compactos-duv.jpg"
+heroImage: "https://images.pexels.com/photos/14965668/pexels-photo-14965668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "café espresso"

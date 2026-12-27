@@ -2,7 +2,7 @@
 title: "Por que as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes ainda geram tanta confusão?"
 description: "Por que as Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes ainda geram tanta confusão?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-as-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequentes-ainda.jpg"
+heroImage: "https://images.pexels.com/photos/33775753/pexels-photo-33775753.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso"
   - "café espresso"

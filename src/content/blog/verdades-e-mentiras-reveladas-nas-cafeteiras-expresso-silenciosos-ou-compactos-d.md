@@ -2,7 +2,7 @@
 title: "Verdades e mentiras reveladas nas Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Verdades e mentiras reveladas nas Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/verdades-e-mentiras-reveladas-nas-cafeteiras-expresso-silenciosos-ou-compactos-d.jpg"
+heroImage: "https://images.pexels.com/photos/17660748/pexels-photo-17660748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "verdades"
   - "mentiras"

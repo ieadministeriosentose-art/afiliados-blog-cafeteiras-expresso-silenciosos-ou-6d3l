@@ -2,7 +2,7 @@
 title: "Pare de sofrer com Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes de uma vez por todas"
 description: "Pare de sofrer com Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes de uma vez por todas"
 pubDate: "2026-12-27"
-heroImage: "/images/pare-de-sofrer-com-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/32339279/pexels-photo-32339279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"

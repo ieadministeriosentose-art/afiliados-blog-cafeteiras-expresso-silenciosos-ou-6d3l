@@ -2,7 +2,7 @@
 title: "Será mito ou verdade? Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes esclarecidas"
 description: "Será mito ou verdade? Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes esclarecidas"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-mito-ou-verdade-cafeteiras-expresso-silenciosos-ou-compactos-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "café em casa"

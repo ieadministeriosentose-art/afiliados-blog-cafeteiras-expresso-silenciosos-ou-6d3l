@@ -2,7 +2,7 @@
 title: "Testei e comprovei: As principais Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 description: "Testei e comprovei: As principais Cafeteiras Expresso Silenciosos ou Compactos dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-e-comprovei-as-principais-cafeteiras-expresso-silenciosos-ou-compactos-du.jpg"
+heroImage: "https://images.pexels.com/photos/33775753/pexels-photo-33775753.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testei"
   - "comprovei"
