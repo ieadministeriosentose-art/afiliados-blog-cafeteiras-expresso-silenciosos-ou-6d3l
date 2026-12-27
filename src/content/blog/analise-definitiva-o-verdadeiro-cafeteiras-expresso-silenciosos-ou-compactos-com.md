@@ -2,7 +2,7 @@
 title: "Análise Definitiva: O Verdadeiro Cafeteiras Expresso Silenciosos ou Compactos como escolher Revelado"
 description: "Análise Definitiva: O Verdadeiro Cafeteiras Expresso Silenciosos ou Compactos como escolher Revelado"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-definitiva-o-verdadeiro-cafeteiras-expresso-silenciosos-ou-compactos-com.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "cafeteiras compactas"

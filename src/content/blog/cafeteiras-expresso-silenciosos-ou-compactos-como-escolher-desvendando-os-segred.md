@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos como escolher: Desvendando os Segredos dos Modelos Ideais"
 description: "Cafeteiras Expresso Silenciosos ou Compactos como escolher: Desvendando os Segredos dos Modelos Ideais"
 pubDate: "2026-12-26"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-desvendando-os-segred.jpg"
+heroImage: "https://images.pexels.com/photos/30946799/pexels-photo-30946799.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso"
   - "Cafeterias Silenciosas"

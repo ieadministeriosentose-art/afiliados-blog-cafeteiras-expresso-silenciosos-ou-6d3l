@@ -2,7 +2,7 @@
 title: "Revelações Surpreendentes Sobre o Mercado de Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 description: "Descubra as melhores cafeteiras expresso silenciosas ou compactas e saiba exatamente o que procurar antes de fazer sua escolha."
 pubDate: "2026-12-26"
-heroImage: "/images/revelacoes-surpreendentes-sobre-o-mercado-de-cafeteiras-expresso-silenciosos-ou-.jpg"
+heroImage: "https://images.pexels.com/photos/6032793/pexels-photo-6032793.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Espresso Compactas"

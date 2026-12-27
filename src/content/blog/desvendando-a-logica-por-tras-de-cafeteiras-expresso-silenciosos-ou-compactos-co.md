@@ -2,7 +2,7 @@
 title: "Desvendando a Lógica Por Trás de Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 description: "Desvendando a Lógica Por Trás de Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-a-logica-por-tras-de-cafeteiras-expresso-silenciosos-ou-compactos-co.jpg"
+heroImage: "https://images.pexels.com/photos/17660748/pexels-photo-17660748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "cafeteira expresso compacta"

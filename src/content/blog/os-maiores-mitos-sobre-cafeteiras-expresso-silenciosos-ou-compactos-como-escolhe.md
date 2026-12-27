@@ -2,7 +2,7 @@
 title: "Os Maiores Mitos Sobre Cafeteiras Expresso Silenciosos ou Compactos como escolher Finalmente Esclarecidos"
 description: "Os Maiores Mitos Sobre Cafeteiras Expresso Silenciosos ou Compactos como escolher Finalmente Esclarecidos"
 pubDate: "2026-12-26"
-heroImage: "/images/os-maiores-mitos-sobre-cafeteiras-expresso-silenciosos-ou-compactos-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maiores"
   - "mitos"

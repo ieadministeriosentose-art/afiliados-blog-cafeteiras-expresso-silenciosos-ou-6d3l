@@ -2,7 +2,7 @@
 title: "Por que o Cafeteiras Expresso Silenciosos ou Compactos como escolher Pode Mudar Suas Manhãs"
 description: "Por que o Cafeteiras Expresso Silenciosos ou Compactos como escolher Pode Mudar Suas Manhãs"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-o-cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-pode-mudar-.jpg"
+heroImage: "https://images.pexels.com/photos/34452501/pexels-photo-34452501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "cafeteiras compactas"

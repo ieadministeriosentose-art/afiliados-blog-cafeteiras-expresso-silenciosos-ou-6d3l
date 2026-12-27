@@ -2,7 +2,7 @@
 title: "Tudo o que Ninguém Te Contou Sobre Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 description: "Tudo o que Ninguém Te Contou Sobre Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-ninguem-te-contou-sobre-cafeteiras-expresso-silenciosos-ou-compactos-.jpg"
+heroImage: "https://images.pexels.com/photos/2147683/pexels-photo-2147683.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina de café compacta"

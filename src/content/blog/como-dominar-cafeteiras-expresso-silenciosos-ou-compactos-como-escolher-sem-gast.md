@@ -2,7 +2,7 @@
 title: "Como Dominar Cafeteiras Expresso Silenciosos ou Compactos como escolher Sem Gastar Horas Pesquisando"
 description: "Descubra as melhores cafeteiras expresso silenciosas e compactas do mercado. Nossa análise detalhada te ajuda a tomar a decisão certa sem perder tempo."
 pubDate: "2026-12-26"
-heroImage: "/images/como-dominar-cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-sem-gast.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"

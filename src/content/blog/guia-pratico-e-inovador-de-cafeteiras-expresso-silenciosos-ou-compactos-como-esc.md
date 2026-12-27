@@ -2,7 +2,7 @@
 title: "Guia Prático e Inovador de Cafeteiras Expresso Silenciosos ou Compactos como escolher para Iniciantes"
 description: "Guia Prático e Inovador de Cafeteiras Expresso Silenciosos ou Compactos como escolher para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-pratico-e-inovador-de-cafeteiras-expresso-silenciosos-ou-compactos-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/5481523/pexels-photo-5481523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteria Expressa"
   - "Café Silencioso"

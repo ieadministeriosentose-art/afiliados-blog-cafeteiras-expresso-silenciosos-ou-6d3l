@@ -2,7 +2,7 @@
 title: "O Futuro de Cafeteiras Expresso Silenciosos ou Compactos como escolher: Tendências e Oportunidades"
 description: "O Futuro de Cafeteiras Expresso Silenciosos ou Compactos como escolher: Tendências e Oportunidades"
 pubDate: "2026-12-27"
-heroImage: "/images/o-futuro-de-cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-tendencia.jpg"
+heroImage: "https://images.pexels.com/photos/38401703/pexels-photo-38401703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "compactas"

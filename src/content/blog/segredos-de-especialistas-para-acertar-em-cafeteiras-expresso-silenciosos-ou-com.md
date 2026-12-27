@@ -2,7 +2,7 @@
 title: "Segredos de Especialistas para Acertar em Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 description: "Segredos de Especialistas para Acertar em Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-especialistas-para-acertar-em-cafeteiras-expresso-silenciosos-ou-com.jpg"
+heroImage: "https://images.pexels.com/photos/6612608/pexels-photo-6612608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "máquina de café compacta"

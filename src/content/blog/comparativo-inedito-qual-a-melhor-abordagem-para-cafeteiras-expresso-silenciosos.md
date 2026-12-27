@@ -2,7 +2,7 @@
 title: "Comparativo Inédito: Qual a Melhor Abordagem para Cafeteiras Expresso Silenciosos ou Compactos como escolher?"
 description: "Comparativo Inédito: Qual a Melhor Abordagem para Cafeteiras Expresso Silenciosos ou Compactos como escolher?"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-inedito-qual-a-melhor-abordagem-para-cafeteiras-expresso-silenciosos.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosos"
   - "Compactos"

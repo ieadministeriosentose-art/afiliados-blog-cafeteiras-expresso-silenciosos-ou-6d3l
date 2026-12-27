@@ -2,7 +2,7 @@
 title: "Guia de Sobrevivência para Escolher Cafeteiras Expresso Silenciosos ou Compactos como escolher Sem Erro"
 description: "Guia de Sobrevivência para Escolher Cafeteiras Expresso Silenciosos ou Compactos como escolher Sem Erro"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-para-escolher-cafeteiras-expresso-silenciosos-ou-compactos.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "cafeteiras compactas"

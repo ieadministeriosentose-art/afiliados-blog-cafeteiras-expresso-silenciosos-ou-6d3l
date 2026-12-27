@@ -2,7 +2,7 @@
 title: "Erros Fatais que Você Comete ao Fazer Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 description: "Erros Fatais que Você Comete ao Fazer Cafeteiras Expresso Silenciosos ou Compactos como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-fazer-cafeteiras-expresso-silenciosos-ou-compact.jpg"
+heroImage: "https://images.pexels.com/photos/32339279/pexels-photo-32339279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Espresso Silenciosas"
   - "Cafeteiras Compactas"

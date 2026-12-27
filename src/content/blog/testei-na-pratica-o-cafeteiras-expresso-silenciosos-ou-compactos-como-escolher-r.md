@@ -2,7 +2,7 @@
 title: "Testei na Prática: O Cafeteiras Expresso Silenciosos ou Compactos como escolher Realmente Funciona?"
 description: "Testei na Prática: O Cafeteiras Expresso Silenciosos ou Compactos como escolher Realmente Funciona?"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-na-pratica-o-cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-r.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testei"
   - "pratica"

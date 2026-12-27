@@ -2,7 +2,7 @@
 title: "Passo a Passo Rápido: Cafeteiras Expresso Silenciosos ou Compactos como escolher Sem Complicação"
 description: "Passo a Passo Rápido: Cafeteiras Expresso Silenciosos ou Compactos como escolher Sem Complicação"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-rapido-cafeteiras-expresso-silenciosos-ou-compactos-como-escolher-.jpg"
+heroImage: "https://images.pexels.com/photos/30298102/pexels-photo-30298102.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "silenciosa"

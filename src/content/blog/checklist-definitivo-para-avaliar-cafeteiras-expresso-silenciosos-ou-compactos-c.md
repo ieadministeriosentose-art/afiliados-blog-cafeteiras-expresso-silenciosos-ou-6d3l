@@ -2,7 +2,7 @@
 title: "Checklist Definitivo para Avaliar Cafeteiras Expresso Silenciosos ou Compactos como escolher com Precisão"
 description: "Checklist Definitivo para Avaliar Cafeteiras Expresso Silenciosos ou Compactos como escolher com Precisão"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-definitivo-para-avaliar-cafeteiras-expresso-silenciosos-ou-compactos-c.jpg"
+heroImage: "https://images.pexels.com/photos/8429814/pexels-photo-8429814.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Máquina Café Compacta"
