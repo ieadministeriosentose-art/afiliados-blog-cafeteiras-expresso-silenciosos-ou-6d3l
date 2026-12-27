@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções: o veredito final após 30 dias de uso"
 description: "Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções: o veredito final após 30 dias de uso"
 pubDate: "2026-12-27"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoes-o-veredito-fin.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso compactas"
   - "cafeteira silenciosa"

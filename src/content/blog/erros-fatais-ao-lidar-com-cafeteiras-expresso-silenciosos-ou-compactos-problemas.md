@@ -2,7 +2,7 @@
 title: "Erros fatais ao lidar com Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções em casa"
 description: "Erros fatais ao lidar com Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções em casa"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-fatais-ao-lidar-com-cafeteiras-expresso-silenciosos-ou-compactos-problemas.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras expresso silenciosas"
   - "Manutenção de máquinas de café"

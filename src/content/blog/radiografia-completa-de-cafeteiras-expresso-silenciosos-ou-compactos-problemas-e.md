@@ -2,7 +2,7 @@
 title: "Radiografia completa de Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções comuns"
 description: "Radiografia completa de Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-completa-de-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e.jpg"
+heroImage: "https://images.pexels.com/photos/32588551/pexels-photo-32588551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Problemas de Café"

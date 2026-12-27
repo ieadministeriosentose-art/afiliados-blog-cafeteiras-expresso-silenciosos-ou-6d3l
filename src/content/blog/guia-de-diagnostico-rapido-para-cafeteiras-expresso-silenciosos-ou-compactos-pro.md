@@ -2,7 +2,7 @@
 title: "Guia de diagnóstico rápido para Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções"
 description: "Guia de diagnóstico rápido para Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-diagnostico-rapido-para-cafeteiras-expresso-silenciosos-ou-compactos-pro.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "problemas com cafeteiras expresso silenciosas"

@@ -2,7 +2,7 @@
 title: "Desvendando Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções com hacks caseiros"
 description: "Desvendando Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções com hacks caseiros"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoes-co.jpg"
+heroImage: "https://images.pexels.com/photos/16916823/pexels-photo-16916823.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteiras expresso silenciosas"
   - "modelos de cafeteira compacta"

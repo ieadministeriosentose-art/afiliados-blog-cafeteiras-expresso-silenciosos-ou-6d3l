@@ -2,7 +2,7 @@
 title: "Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções que os fabricantes não contam"
 description: "Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções que os fabricantes não contam"
 pubDate: "2026-12-27"
-heroImage: "/images/cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoes-que-os-fabrica.jpg"
+heroImage: "https://images.pexels.com/photos/13696013/pexels-photo-13696013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "café"
   - "cafeteiras expresso"

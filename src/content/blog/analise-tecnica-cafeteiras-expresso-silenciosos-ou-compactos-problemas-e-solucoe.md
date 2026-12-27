@@ -2,7 +2,7 @@
 title: "Análise técnica: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções sob o microscópio"
 description: "Análise técnica: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções sob o microscópio"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-tecnica-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/32588551/pexels-photo-32588551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso"
   - "compacta silenciosa"

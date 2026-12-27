@@ -2,7 +2,7 @@
 title: "Dilemas de cafeteria em casa: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções resolvidos"
 description: "Dilemas de cafeteria em casa: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções resolvidos"
 pubDate: "2026-12-27"
-heroImage: "/images/dilemas-de-cafeteria-em-casa-cafeteiras-expresso-silenciosos-ou-compactos-proble.jpg"
+heroImage: "https://images.pexels.com/photos/28908108/pexels-photo-28908108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "CafeterasExpressoSilenciosasCompactas"
   - "DilemasCafeteriaEmCasa"

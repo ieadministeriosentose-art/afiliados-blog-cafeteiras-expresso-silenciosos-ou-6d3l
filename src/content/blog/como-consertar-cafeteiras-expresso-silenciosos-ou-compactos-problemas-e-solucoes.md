@@ -2,7 +2,7 @@
 title: "Como consertar Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções sem gastar uma fortuna"
 description: "Como consertar Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções sem gastar uma fortuna"
 pubDate: "2026-12-27"
-heroImage: "/images/como-consertar-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoes.jpg"
+heroImage: "https://images.pexels.com/photos/37492289/pexels-photo-37492289.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Manutenção de Equipamentos Domésticos"

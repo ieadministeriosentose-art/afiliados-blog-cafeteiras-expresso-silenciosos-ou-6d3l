@@ -2,7 +2,7 @@
 title: "Superando Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções com estas 5 dicas de ouro"
 description: "Superando Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções com estas 5 dicas de ouro"
 pubDate: "2026-12-27"
-heroImage: "/images/superando-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-solucoes-com-.jpg"
+heroImage: "https://images.pexels.com/photos/6032793/pexels-photo-6032793.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira Expresso Silenciosa"
   - "Manutenção da Cafeteira"

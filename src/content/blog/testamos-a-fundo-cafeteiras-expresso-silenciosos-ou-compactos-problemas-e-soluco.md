@@ -2,7 +2,7 @@
 title: "Testamos a fundo: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções na prática"
 description: "Testamos a fundo: Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções na prática"
 pubDate: "2026-12-27"
-heroImage: "/images/testamos-a-fundo-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/12246501/pexels-photo-12246501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cafeteira expresso silenciosa"
   - "compactas"

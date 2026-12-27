@@ -2,7 +2,7 @@
 title: "O lado oculto de Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções que ninguém revela"
 description: "O lado oculto de Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções que ninguém revela"
 pubDate: "2026-12-27"
-heroImage: "/images/o-lado-oculto-de-cafeteiras-expresso-silenciosos-ou-compactos-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/7090425/pexels-photo-7090425.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteiras Expresso Silenciosas"
   - "Cafeteiras Compactas"

@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência para Cafeteiras Expresso Silenciosos ou Compactos problemas e soluções diários"
 description: "Descubra como escolher e manter sua cafeteira expresso silenciosa ou compacta com o nosso guia completo. Problemas resolvidos de forma prática e eficaz."
 pubDate: "2026-12-27"
-heroImage: "/images/manual-de-sobrevivencia-para-cafeteiras-expresso-silenciosos-ou-compactos-proble.jpg"
+heroImage: "https://images.pexels.com/photos/6971047/pexels-photo-6971047.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cafeteira expresso silenciosa"
   - "compacta"
